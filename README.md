@@ -36,6 +36,12 @@ EdgeEver 笔记插件：保存后事件驱动同步 Markdown 到 GitHub，通过
 
 `JavaScript` · `GitHub Contents API` · `Plugin`
 
+### [starter-kit](https://github.com/xxynly/starter-kit) · [hblog](https://github.com/xxynly/hblog)
+基于 [Hashnode/starter-kit](https://github.com/Hashnode/starter-kit) 的二次开发与定制博客：`starter-kit` 扩展了归档、搜索、专题、标签与 About 页面，更新 GraphQL Schema 并定制主题；`hblog` 在此基础上面向实际部署增加阅读进度条、OG 图片优化、AdSense 与样式改造。
+*Customized Hashnode Headless CMS blogs: added archive / search / series / tags / About pages, GraphQL codegen and theme work (`starter-kit`), plus reading progress, OG image improvements and deployment polish (`hblog`).*
+
+`Next.js` · `TypeScript` · `GraphQL` · `Tailwind CSS`
+
 ---
 
 *本账号中的其他公开仓库为技术调研、fork 或模板部署归档，均已标注为 Archived，不代表原创项目。*
